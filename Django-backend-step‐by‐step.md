@@ -21,3 +21,14 @@ python manage.py startapp api
 python manage.py startapp address_book
 ```
 We must editing the settings.py `backend/core/settings.py` file for connection with database on Supabase and secure our app by using environments variables
+
+Test connection with database
+```bash
+python manage.py makemigrations
+```
+Result: _No changes detected_
+
+Apply all changes to database
+```bash
+python manage.py migrate
+```
